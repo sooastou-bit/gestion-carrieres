@@ -1,0 +1,143 @@
+
+.carriere-page {
+  padding: 24px;
+  background: #f8fafc;
+  min-height: 100%;
+  color: #1e293b;
+}
+
+.carriere-entete {
+  margin-bottom: 24px;
+}
+
+.carriere-entete h2 {
+  margin: 0 0 8px;
+  font-size: 23px;
+  color: #172554;
+}
+
+.carriere-entete p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.carriere-section {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.carriere-section h3 {
+  margin: 0 0 18px;
+  font-size: 16px;
+  color: #166534;
+}
+
+.carriere-grille {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.carriere-grille label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.carriere-grille input,
+.carriere-grille select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+}
+
+.carriere-grille input:focus,
+.carriere-grille select:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+.carriere-aide {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.carriere-fichier {
+  display: block;
+  padding: 22px;
+  border: 2px dashed #94a3b8;
+  border-radius: 10px;
+  text-align: center;
+  background: #f8fafc;
+  cursor: pointer;
+  color: #166534;
+  font-weight: 600;
+}
+
+.carriere-fichier input {
+  display: block;
+  margin: 14px auto 0;
+  max-width: 100%;
+}
+
+.carriere-fichier-nom {
+  color: #166534;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.carriere-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.carriere-actions button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.carriere-annuler {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.carriere-enregistrer {
+  background: #15803d;
+  color: white;
+}
+
+.carriere-enregistrer:hover {
+  background: #166534;
+}
+
+@media (max-width: 700px) {
+  .carriere-grille {
+    grid-template-columns: 1fr;
+  }
+
+  .carriere-page {
+    padding: 14px;
+  }
+
+  .carriere-actions {
+    flex-direction: column;
+  }
+}
